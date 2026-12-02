@@ -9,7 +9,7 @@ test('the complete resume collections are present', () => {
   assert.equal(content.education.length, 3);
   assert.equal(content.publications.length, 48);
   assert.equal(content.projects.length, 15);
-  assert.equal(content.awards.length, 26);
+  assert.equal(content.awards.length, 28);
   assert.equal(content.skills.length, 5);
   assert.equal(content.services.length, 34);
 });
@@ -132,7 +132,7 @@ test('concise presentation retains the source facts and correct author roles', (
 
 test('the three confirmed 2026 honors retain the 2025 scholarship and mentoring society', () => {
   const doctoral=content.awards.filter(a=>a.group.zh==='博士期间');
-  assert.equal(doctoral.length,12);
+  assert.equal(doctoral.length,14);
   const scholarships=doctoral.filter(a=>a.displayTitle.zh==='北京师范大学博士研究生学业一等奖学金');
   assert.deepEqual(scholarships.map(a=>a.dates).sort(),['2025','2026']);
   assert.equal(doctoral.filter(a=>a.dates==='2026'&&a.displayTitle.zh==='北京师范大学三好学生').length,1);

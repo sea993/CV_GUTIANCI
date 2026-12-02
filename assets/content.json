@@ -2429,6 +2429,42 @@
   "awards": [
     {
       "sourceIndices": [],
+      "sourceType": "award-announcement",
+      "text": {
+        "zh": "2026年第一届地表过程与灾害风险防控研究生学术论坛暨竞赛二等奖",
+        "en": "2026 — Second prize, 1st Graduate Academic Forum and Competition on Earth Surface Processes and Disaster Risk Prevention and Control."
+      },
+      "group": {
+        "zh": "博士期间",
+        "en": "Doctoral studies"
+      },
+      "displayTitle": {
+        "zh": "2026年第一届地表过程与灾害风险防控研究生学术论坛暨竞赛二等奖",
+        "en": "Second prize, 1st Graduate Academic Forum and Competition on Earth Surface Processes and Disaster Risk Prevention and Control"
+      },
+      "dates": "2026",
+      "sourceUrl": "https://geo.bnu.edu.cn/xwzx/d7fb9c11ad22492ebae42cfd4cd809b6.html"
+    },
+    {
+      "sourceIndices": [],
+      "sourceType": "award-announcement",
+      "text": {
+        "zh": "2026年北京师范大学地理科学学部自然资源学院第十届研究生学术能力竞赛三等奖",
+        "en": "2026 — Third prize, 10th Graduate Academic Ability Competition, School of Natural Resources, Faculty of Geographical Science, Beijing Normal University."
+      },
+      "group": {
+        "zh": "博士期间",
+        "en": "Doctoral studies"
+      },
+      "displayTitle": {
+        "zh": "北京师范大学地理科学学部自然资源学院第十届研究生学术能力竞赛三等奖",
+        "en": "Third prize, 10th Graduate Academic Ability Competition, School of Natural Resources, Faculty of Geographical Science, Beijing Normal University"
+      },
+      "dates": "2026",
+      "sourceUrl": "https://geo.bnu.edu.cn/xwzx/23fd1ad9e94947939ce052d2a4b7e97f.html"
+    },
+    {
+      "sourceIndices": [],
       "sourceType": "author-confirmed",
       "sourceDate": "2026-10-24",
       "text": {
